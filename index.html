@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part 107 Diagnostic</title>
+<meta name="claude:search" content="A Part 107 drone pilot practice test that scores each topic. Students choose a 52-question diagnostic, a 60-question full practice test, or a 10-question topic drill, answer one question at a time, then see a score breakdown by topic with a study plan and a review of missed questions. Maroon and gold, like a school test-prep tool or FAA knowledge test simulator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16080c);--ink:light-dark(#1d1416,#f3ecee);--mute:light-dark(#6b5c60,#b9a9ad);--line:light-dark(#e6dcdf,#3a2228);--card:light-dark(#faf6f7,#22100f);--m:#5c0a20;--mInk:light-dark(#5c0a20,#e9a3b5);--g:#c8973a;--good:light-dark(#1e7a46,#5fd393);--mid:light-dark(#a86b00,#f2b84b);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+button,input,select{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+.btn{min-height:46px;padding:10px 20px;border-radius:10px;border:2px solid var(--m);background:var(--m);color:#fff;font-weight:600}
+.btn.ghost{background:transparent;color:var(--mInk);border-color:var(--line)}
+.btn:disabled{opacity:.45;cursor:default}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{background:var(--m);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+header.top b{font-family:"Barlow Condensed";font-size:22px;letter-spacing:.3px}
+header.top span{opacity:.85;font-size:15px}
+</style>
+<header class="top"><div class="wrap"><b>Drone Technology · Part 107 Test Prep</b><span id="hdrInfo">Mr. Cope · Room 322</span></div></header>
+
+<style>
+#start .hero{background:var(--m);color:#fff;padding:34px 0 46px}
+#start .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:center}
+#start h1{font-size:clamp(38px,6vw,56px)}
+#start .hero p{max-width:60ch;opacity:.92}
+#start .hero .note{background:rgba(255,255,255,.1);border-left:4px solid var(--g);padding:10px 14px;border-radius:6px;font-size:15px}
+.gauge{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px}
+.gauge h3{font-size:20px;color:var(--g);margin-bottom:10px}
+.gauge .r{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px;margin:7px 0}
+.gauge .bar{height:10px;background:rgba(255,255,255,.15);border-radius:6px;overflow:hidden}
+.gauge .bar i{display:block;height:100%;background:var(--g)}
+.setup{padding:28px 0 40px}
+.setup .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.mode{border:2px solid var(--line);border-radius:14px;padding:16px;background:var(--card);text-align:left;color:var(--ink)}
+.mode[aria-pressed=true]{border-color:var(--m);box-shadow:0 0 0 2px var(--m) inset}
+.mode h3{font-size:24px;color:var(--mInk)}
+.mode small{display:block;color:var(--mute);margin-top:4px}
+.field{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:end;margin:10px 0 20px}
+.field label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.field input[type=text],.field select{min-height:46px;border:2px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--bg);color:var(--ink);font-size:16px;min-width:240px}
+.chk{display:flex!important;align-items:center;gap:10px;font-weight:500!important}
+.chk input{width:22px;height:22px;accent-color:var(--m)}
+@media(max-width:760px){#start .hero .wrap{grid-template-columns:1fr}.setup .grid{grid-template-columns:1fr}}
+</style>
+<section id="start">
+  <div class="hero"><div class="wrap">
+    <div>
+      <h1>Find out what you know before the FAA does.</h1>
+      <p>Answer Part 107 knowledge test questions, then get a breakdown of every topic: what you’ve got down, and what to study next. The real test is 60 questions and you need 70% to pass.</p>
+      <p class="note"><strong>Study tool only:</strong> scores here don’t count. Your graded attempts for Part 107 Practice Test 3X 80% are taken in the Canvas <strong>Part 107 Practice Test</strong>.</p>
+    </div>
+    <div class="gauge" aria-label="Sample results breakdown">
+      <h3>Your results will look like this</h3>
+      <div class="r"><span>Regulations</span><span class="bar"><i style="width:88%"></i></span><span>88%</span></div>
+      <div class="r"><span>Airspace</span><span class="bar"><i style="width:75%"></i></span><span>75%</span></div>
+      <div class="r"><span>Weather</span><span class="bar"><i style="width:50%"></i></span><span>50%</span></div>
+      <div class="r"><span>Night operations</span><span class="bar"><i style="width:100%"></i></span><span>100%</span></div>
+      <div class="r"><span>Radio</span><span class="bar"><i style="width:63%"></i></span><span>63%</span></div>
+    </div>
+  </div></div>
+  <div class="setup wrap">
+    <h2 style="font-size:30px">Choose a test</h2>
+    <div class="grid" id="modes"></div>
+    <form id="setupForm" class="field">
+      <label for="stuName">Your name<input id="stuName" type="text" autocomplete="name" placeholder="First and last name" required></label>
+      <label for="drillTopic" id="drillWrap" class="hide">Topic to drill<select id="drillTopic"></select></label>
+      <label class="chk" for="hasSupp"><input id="hasSupp" type="checkbox" checked> I have my FAA Testing Supplement (include figure questions)</label>
+      <button class="btn" id="startBtn" type="submit">Start test</button>
+    </form>
+  </div>
+</section>
+
+<style>
+#quiz{padding:24px 0 50px}
+.qtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mute);font-size:15px}
+.prog{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:10px 0 22px}
+.prog i{display:block;height:100%;background:var(--m);transition:width .2s}
+.qcard{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--card)}
+.qcard .tag{display:inline-block;font-size:14px;font-weight:600;color:var(--mInk);background:color-mix(in srgb,var(--m) 12%,transparent);border-radius:20px;padding:3px 12px;margin-bottom:12px}
+.qcard .fig{font-size:14px;color:var(--mid);font-weight:600;margin-left:8px}
+#qText{font-size:clamp(20px,2.6vw,25px);font-weight:600;line-height:1.35;margin:0 0 18px}
+.choices{display:grid;gap:10px}
+.choice{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:center;text-align:left;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 14px;min-height:56px;font-size:17px}
+.choice b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--line);font-family:"Barlow Condensed";font-size:19px}
+.choice[aria-checked=true]{border-color:var(--m)}
+.choice[aria-checked=true] b{background:var(--m);color:#fff}
+.qnav{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.dots button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font-size:13px;padding:0}
+.dots button.done{background:color-mix(in srgb,var(--m) 18%,transparent);color:var(--ink)}
+.dots button.cur{border:2px solid var(--m);color:var(--ink);font-weight:700}
+</style>
+<section id="quiz" class="hide"><div class="wrap">
+  <div class="qtop"><span id="qCount"></span><span id="qMode"></span></div>
+  <div class="prog"><i id="progBar" style="width:0"></i></div>
+  <div class="qcard">
+    <span class="tag" id="qTag"></span><span class="fig hide" id="qFig">Use your Testing Supplement</span>
+    <p id="qText"></p>
+    <div class="choices" id="choices" role="radiogroup" aria-labelledby="qText"></div>
+  </div>
+  <div class="qnav">
+    <button class="btn ghost" id="backBtn" type="button">← Back</button>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="btn ghost" id="finishBtn" type="button">Finish and score</button>
+      <button class="btn" id="nextBtn" type="button">Next →</button>
+    </div>
+  </div>
+  <div class="dots" id="dots" aria-label="Jump to a question"></div>
+</div></section>
+
+<style>
+.dlg{position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;padding:16px;z-index:5}
+.dlg div{background:var(--bg);border-radius:16px;padding:22px;max-width:440px}
+.dlg p{margin:0 0 16px}
+</style>
+<div class="dlg hide" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgText"><div><p id="dlgText"></p><div style="display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap"><button class="btn ghost" id="dlgNo" type="button">Keep working</button><button class="btn" id="dlgYes" type="button">Score it</button></div></div></div>
+
+<style>
+#results .band{background:var(--m);color:#fff;padding:30px 0 34px}
+#results .band .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.score{font-family:"Barlow Condensed";font-size:clamp(70px,13vw,120px);line-height:.9}
+.score small{font-size:.32em;display:block;color:var(--g);letter-spacing:.3px}
+#resHead{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+#resSub{opacity:.92;max-width:62ch;margin:0}
+.passline{margin-top:14px;height:12px;background:rgba(255,255,255,.18);border-radius:7px;position:relative}
+.passline i{display:block;height:100%;border-radius:7px;background:var(--g)}
+.passline em{position:absolute;left:70%;top:-6px;bottom:-6px;border-left:2px dashed #fff}
+.passline span{position:absolute;left:70%;top:16px;font-size:13px;transform:translateX(-50%)}
+.res{padding:28px 0 50px}
+.res h2{font-size:30px;margin:26px 0 12px}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+.trow{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.trow .nm{font-weight:600;line-height:1.2}.trow .nm small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.trow .bar{height:14px;background:var(--line);border-radius:8px;overflow:hidden}
+.trow .bar i{display:block;height:100%}
+.trow .pct{text-align:right;font-weight:700;font-size:15px}
+.trow .pct small{display:block;font-weight:500;font-size:12px}
+.s-good{color:var(--good)}.s-mid{color:var(--mid)}.s-bad{color:var(--bad)}
+.b-good{background:var(--good)}.b-mid{background:var(--mid)}.b-bad{background:var(--bad)}
+.plan{border:2px solid var(--m);border-radius:16px;padding:18px;background:var(--card)}
+.plan h3{font-size:24px;color:var(--mInk);margin-bottom:8px}
+.plan ol{margin:0;padding-left:22px}.plan li{margin:10px 0}
+.plan li b{display:block}
+.areas .trow{grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.5em}
+.miss{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;background:var(--card)}
+.miss .t{font-size:13px;color:var(--mInk);font-weight:600}
+.miss p{margin:4px 0 8px;font-weight:600}
+.miss .y{color:var(--bad)}.miss .c{color:var(--good)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+#copyMsg{color:var(--good);font-weight:600;align-self:center}
+@media(max-width:760px){#results .band .wrap,.cols{grid-template-columns:1fr}.trow{grid-template-columns:minmax(0,1fr) 5.5em}.trow .bar{grid-column:1/-1;grid-row:2}}
+</style>
+<section id="results" class="hide">
+  <div class="band"><div class="wrap">
+    <div class="score" id="resScore"></div>
+    <div>
+      <h2 id="resHead"></h2>
+      <p id="resSub"></p>
+      <div class="passline" aria-hidden="true"><i id="passBar"></i><em></em><span>70% pass</span></div>
+    </div>
+  </div></div>
+  <div class="res wrap">
+    <div class="cols">
+      <div>
+        <h2>Score by topic</h2>
+        <div id="topicRows"></div>
+        <h2>FAA knowledge areas</h2>
+        <div class="areas" id="areaRows"></div>
+      </div>
+      <div>
+        <h2>Your study plan</h2>
+        <div class="plan" id="plan"></div>
+        <div class="acts">
+          <button class="btn" id="copyBtn" type="button">Copy my results</button>
+          <button class="btn ghost" id="againBtn" type="button">Take another test</button>
+          <span id="copyMsg" role="status"></span>
+        </div>
+        <p style="color:var(--mute);font-size:15px">These results are for studying only. Your graded attempts are in the Canvas Part 107 Practice Test.</p>
+      </div>
+    </div>
+    <h2 id="missHead">Questions to review</h2>
+    <div id="missList"></div>
+  </div>
+</section>
+
+<script>
+const POOL = [{"t": "reg", "q": "Under Part 107, the maximum altitude for a small UAS (when not flying near a structure) is", "c": ["400 feet MSL.", "400 feet AGL.", "500 feet AGL."], "a": 1, "fig": false}, {"t": "reg", "q": "The maximum groundspeed allowed for a small UAS under Part 107 is", "c": ["87 knots (100 mph).", "100 knots (115 mph).", "120 miles per hour."], "a": 0, "fig": false}, {"t": "reg", "q": "To fly under Part 107, a small unmanned aircraft must weigh", "c": ["less than 25 pounds at takeoff.", "less than 100 pounds at takeoff.", "less than 55 pounds at takeoff, including everything on board."], "a": 2, "fig": false}, {"t": "reg", "q": "The minimum flight visibility, as seen from the control station, is", "c": ["1 statute mile.", "3 statute miles.", "5 statute miles."], "a": 1, "fig": false}, {"t": "reg", "q": "A small UAS must stay at least ____ below clouds.", "c": ["500 feet", "1,000 feet", "2,000 feet"], "a": 0, "fig": false}, {"t": "air", "q": "In which class of airspace can a Part 107 pilot fly without ATC authorization?", "c": ["Class C", "Class D", "Class G"], "a": 2, "fig": false}, {"t": "air", "q": "LAANC gives remote pilots", "c": ["near real-time authorization to fly in controlled airspace.", "a replacement for the Remote Pilot Certificate.", "an official weather briefing for each flight."], "a": 0, "fig": false}, {"t": "tfr", "q": "To fly in an active restricted area, a remote pilot must", "c": ["notify the nearest airport by phone.", "get permission from the using or controlling agency.", "fly only at night when the area is quiet."], "a": 1, "fig": false}, {"t": "tfr", "q": "Which official FAA website lists active Temporary Flight Restrictions (TFRs)?", "c": ["aviationweather.gov", "faadronezone.faa.gov", "tfr.faa.gov"], "a": 2, "fig": false}, {"t": "chart", "q": "A location at 39.5° N is written in degrees and minutes as", "c": ["39° 05′ N.", "39° 30′ N.", "39° 50′ N."], "a": 1, "fig": false}, {"t": "chart", "q": "On a sectional chart, Class C airspace is shown with", "c": ["solid magenta lines.", "dashed blue lines.", "solid blue lines."], "a": 0, "fig": false}, {"t": "reg", "q": "To keep their aeronautical knowledge current, a remote pilot must complete recurrent training every ____ calendar months.", "c": ["12", "36", "24"], "a": 2, "fig": false}, {"t": "reg", "q": "When flying within 400 feet of a structure, a small UAS may fly higher than 400 feet AGL as long as it stays no higher than", "c": ["400 feet above the structure’s highest point.", "500 feet above the ground.", "200 feet above the structure’s highest point."], "a": 0, "fig": false}, {"t": "reg", "q": "A remote pilot may not fly within ____ hours after drinking alcohol.", "c": ["4", "12", "8"], "a": 2, "fig": false}, {"t": "emer", "q": "An accident that causes serious injury or more than $500 in property damage (not counting the drone) must be reported to the FAA within", "c": ["30 days.", "10 days.", "60 days."], "a": 1, "fig": false}, {"t": "air", "q": "Class A airspace begins at", "c": ["14,500 feet MSL.", "10,000 feet MSL.", "18,000 feet MSL."], "a": 2, "fig": false}, {"t": "reg", "q": "A drone without built-in Standard Remote ID can still meet the Remote ID rule by", "c": ["attaching an FAA-accepted Remote ID broadcast module.", "flying only below 200 feet AGL.", "turning off its anti-collision lights."], "a": 0, "fig": false}, {"t": "night", "q": "To fly at night under Part 107, the drone must have anti-collision lighting visible for at least", "c": ["1 statute mile.", "3 statute miles.", "5 statute miles."], "a": 1, "fig": false}, {"t": "apt", "q": "A drone hovers 200 feet above a runway. It is not near any airplane, but a pilot waiting to take off decides to hold. Under §107.43, the remote PIC", "c": ["did nothing wrong, because there was no collision risk.", "interfered with airport operations.", "did nothing wrong, because the drone was below 400 feet AGL."], "a": 1, "fig": false}, {"t": "apt", "q": "Runway 27 is aligned with a heading of about", "c": ["270° magnetic.", "027° magnetic.", "270° true."], "a": 0, "fig": false}, {"t": "apt", "q": "The opposite end of Runway 14 is Runway", "c": ["41.", "04.", "32."], "a": 2, "fig": false}, {"t": "apt", "q": "Unless a chart or the Chart Supplement says otherwise, all turns in an airport traffic pattern are made to the", "c": ["right.", "left.", "north."], "a": 1, "fig": false}, {"t": "apt", "q": "The recommended way for an airplane to enter the traffic pattern at a nontowered airport is", "c": ["at a 45° angle to the downwind leg, near midfield.", "straight in on final from 5 miles out.", "over the departure end on the crosswind leg."], "a": 0, "fig": false}, {"t": "apt", "q": "A pilot reports “midfield left downwind for Runway 13.” Where is the airplane compared to the runway?", "c": ["Southwest", "Northwest", "Northeast"], "a": 2, "fig": false}, {"t": "apt", "q": "A Security Identification Display Area (SIDA) at an airport is an area where", "c": ["drones may fly without ATC authorization.", "you must display an airport-issued ID badge to enter or move around.", "pilots self-announce on the CTAF."], "a": 1, "fig": false}, {"t": "apt", "q": "At a runway holding-position marking (two solid and two dashed yellow lines), an aircraft must stop on the", "c": ["solid-line side.", "dashed-line side.", "side closest to the terminal."], "a": 0, "fig": false}, {"t": "apt", "q": "A mandatory instruction sign at an airport has", "c": ["a black background with yellow letters.", "a yellow background with black letters.", "a red background with white letters."], "a": 2, "fig": false}, {"t": "apt", "q": "Which source gives the most complete information about a specific public-use airport, including its traffic pattern direction and remarks?", "c": ["The sectional chart", "The Chart Supplement", "The B4UFLY app"], "a": 1, "fig": false}, {"t": "radio", "q": "At an airport without an operating control tower, pilots announce their position and intentions on the", "c": ["Common Traffic Advisory Frequency (CTAF).", "ATIS frequency.", "ground control frequency."], "a": 0, "fig": false}, {"t": "radio", "q": "At an airport with no tower, no Flight Service, and no UNICOM, pilots self-announce on MULTICOM, which is", "c": ["121.5.", "122.8.", "122.9."], "a": 2, "fig": false}, {"t": "radio", "q": "The Automatic Terminal Information Service (ATIS) is", "c": ["the frequency used to request a takeoff clearance.", "a continuous broadcast of recorded noncontrol information at busier airports.", "the CTAF at a nontowered airport."], "a": 1, "fig": false}, {"t": "radio", "q": "It is December in Reno (Pacific Standard Time, UTC−8). What is 2200Z in local time?", "c": ["2:00 PM", "6:00 AM", "3:00 PM"], "a": 0, "fig": false}, {"t": "radio", "q": "Which correctly spells the word DRONE in the phonetic alphabet?", "c": ["David Romeo Oscar Nancy Echo", "Delta Romeo Oscar November Echo", "Delta Robert Ocean November Echo"], "a": 1, "fig": false}, {"t": "radio", "q": "How should a pilot say an altitude of 4,500 feet on the radio?", "c": ["“Forty-five hundred”", "“Four five zero zero”", "“Four thousand five hundred”"], "a": 2, "fig": false}, {"t": "apt", "q": "Runway markings are ____, and taxiway markings are ____.", "c": ["white; yellow", "yellow; white", "white; blue"], "a": 0, "fig": false}, {"t": "apt", "q": "White arrows leading up to a white bar across a runway show a displaced threshold. The pavement with the arrows may be used for", "c": ["landing touchdowns only.", "nothing — it is closed.", "taxiing, takeoff, and landing rollout, but not touchdown."], "a": 2, "fig": false}, {"t": "apt", "q": "A location sign, which tells a pilot which taxiway or runway they are on, has", "c": ["a red background with white letters.", "a black background with yellow letters and a yellow border.", "a yellow background with black letters."], "a": 1, "fig": false}, {"t": "apt", "q": "Under §107.43, a remote pilot may not interfere with operations and traffic patterns at", "c": ["any airport, heliport, or seaplane base.", "towered airports only.", "airports with runways longer than 5,000 feet."], "a": 0, "fig": false}, {"t": "apt", "q": "The recommended traffic pattern altitude for most small airplanes is about", "c": ["400 feet AGL.", "3,000 feet AGL.", "1,000 feet AGL."], "a": 2, "fig": false}, {"t": "chart", "q": "On a sectional chart, “RP 9” in an airport’s data block means", "c": ["Runway 9 is permanently closed.", "Runway 9 uses a right-hand traffic pattern.", "the runway is 900 feet long."], "a": 1, "fig": false}, {"t": "radio", "q": "On a sectional chart, a star (★) right after the control tower frequency means the tower", "c": ["operates part-time.", "has a rotating beacon.", "uses UNICOM for ground control."], "a": 0, "fig": false}, {"t": "radio", "q": "UNICOM is", "c": ["the FAA’s recorded weather broadcast.", "a non-government station that can give pilots airport information on request.", "the emergency frequency."], "a": 1, "fig": false}, {"t": "radio", "q": "Unless the word “true” is added, headings and wind directions spoken on the radio are", "c": ["true headings.", "compass errors.", "magnetic headings."], "a": 2, "fig": false}, {"t": "reg", "q": "The minimum age to obtain a Remote Pilot Certificate is ____ years old.", "c": ["14", "16", "18"], "a": 1, "fig": false}, {"t": "reg", "q": "A small unmanned aircraft must weigh ____ at takeoff, including everything on board or attached.", "c": ["less than 55 pounds", "less than 25 pounds", "less than 100 pounds"], "a": 0, "fig": false}, {"t": "reg", "q": "Who has final authority and responsibility for the operation of a small UAS?", "c": ["The visual observer", "The remote pilot in command", "The person manipulating the controls"], "a": 1, "fig": false}, {"t": "air", "q": "A small UAS must stay at least ____ horizontally from clouds.", "c": ["2,000 feet", "500 feet", "1,000 feet"], "a": 0, "fig": false}, {"t": "air", "q": "On a sectional chart, Class B airspace is shown with", "c": ["dashed blue lines.", "solid magenta lines.", "solid blue lines."], "a": 2, "fig": false}, {"t": "air", "q": "On a sectional chart, Class D airspace is shown with", "c": ["dashed blue lines.", "solid magenta lines.", "a magenta vignette."], "a": 0, "fig": false}, {"t": "air", "q": "On a sectional chart, Class E airspace that begins at the surface is shown with", "c": ["solid blue lines.", "dashed magenta lines.", "a blue vignette."], "a": 1, "fig": false}, {"t": "air", "q": "(Refer to the FAA Testing Supplement, Figure 26, area 4.) You have been hired to inspect the tower under construction at 46.9N and 98.6W, near Jamestown Regional (JMS). What must you receive prior to flying your unmanned aircraft in this area?", "c": ["Authorization from ATC.", "Authorization from the military.", "Authorization from the National Park Service."], "a": 0, "fig": true}, {"t": "air", "q": "(Refer to the FAA Testing Supplement, Figure 23, area 3.) What is the floor of the Savannah Class C airspace at the shelf area (outer circle)?", "c": ["1,300 feet MSL.", "1,300 feet AGL.", "1,700 feet MSL."], "a": 0, "fig": true}, {"t": "tfr", "q": "A prohibited area, such as P-56 over Washington, D.C., means that", "c": ["flight is not allowed within it.", "flight is allowed with a LAANC authorization.", "flight is allowed above 400 feet AGL."], "a": 0, "fig": false}, {"t": "tfr", "q": "Restricted areas contain hazards such as artillery firing. To fly in an active restricted area, a remote pilot must", "c": ["notify the nearest airport by phone.", "get permission from the controlling or using agency.", "fly only at night when the area is quiet."], "a": 1, "fig": false}, {"t": "tfr", "q": "A Military Operations Area (MOA) separates military training from IFR traffic. For a drone pilot, an MOA", "c": ["is off-limits at all times.", "requires a Part 107 waiver to enter.", "does not prohibit flight, but calls for extra caution."], "a": 2, "fig": false}, {"t": "tfr", "q": "Areas with a high volume of pilot training or unusual aerial activity are shown on charts as", "c": ["warning areas.", "alert areas.", "prohibited areas."], "a": 1, "fig": false}, {"t": "tfr", "q": "Special use airspace that begins 3 nautical miles off the U.S. coast and contains hazards to aircraft is called a(n)", "c": ["warning area.", "Military Operations Area.", "alert area."], "a": 0, "fig": false}, {"t": "tfr", "q": "The standing TFR over major sporting events extends ____ from the stadium, up to 3,000 feet AGL.", "c": ["1 nautical mile", "5 nautical miles", "3 nautical miles"], "a": 2, "fig": false}, {"t": "tfr", "q": "Flying a drone near a wildfire is dangerous mainly because", "c": ["it can force firefighting aircraft to stop operating.", "heat from the fire creates Class B airspace.", "smoke blocks the drone’s Remote ID signal."], "a": 0, "fig": false}, {"t": "tfr", "q": "On a sectional chart, a Military Training Route labeled “IR” is flown under", "c": ["visual flight rules.", "instrument flight rules.", "Part 107 rules."], "a": 1, "fig": false}, {"t": "tfr", "q": "(Refer to the FAA Testing Supplement, Figure 20, area 5.) How would a remote PIC “CHECK NOTAMS” as noted in the CAUTION box regarding the unmarked balloon?", "c": ["By using the B4UFLY mobile app.", "By contacting the FAA district office.", "By obtaining a briefing through an online source such as 1800WXBrief.com."], "a": 2, "fig": true}, {"t": "chart", "q": "One degree of latitude is divided into ____ minutes.", "c": ["30", "100", "60"], "a": 2, "fig": false}, {"t": "chart", "q": "Lines of latitude run ____ and measure distance north or south of the equator.", "c": ["east–west", "north–south", "diagonally"], "a": 0, "fig": false}, {"t": "chart", "q": "Lines of longitude measure distance east or west of the", "c": ["equator.", "prime meridian.", "magnetic North Pole."], "a": 1, "fig": false}, {"t": "chart", "q": "A location at 39.7° N is written in degrees and minutes as", "c": ["39° 07′ N.", "39° 70′ N.", "39° 42′ N."], "a": 2, "fig": false}, {"t": "chart", "q": "Magnetic variation is the angle between", "c": ["true north and magnetic north.", "latitude and longitude lines.", "the runway and the wind."], "a": 0, "fig": false}, {"t": "chart", "q": "On a sectional chart, airports with control towers are shown in ____.", "c": ["magenta", "blue", "green"], "a": 1, "fig": false}, {"t": "radio", "q": "At an uncontrolled airport, pilots announce their position and intentions on the", "c": ["ATIS frequency.", "CTAF.", "Class B frequency."], "a": 1, "fig": false}, {"t": "chart", "q": "On a sectional chart, the obstruction height shown in parentheses is measured in", "c": ["feet MSL.", "nautical miles.", "feet AGL."], "a": 2, "fig": false}, {"t": "chart", "q": "Inside the area shaded by a magenta vignette, the floor of Class E airspace is", "c": ["700 feet AGL.", "1,200 feet AGL.", "the surface."], "a": 0, "fig": false}, {"t": "chart", "q": "(Refer to the FAA Testing Supplement, Figure 22, area 2.) At Coeur d’Alene, which frequency should be used as the Common Traffic Advisory Frequency (CTAF) to monitor airport traffic?", "c": ["122.8 MHz.", "122.05 MHz.", "135.075 MHz."], "a": 0, "fig": true}, {"t": "chart", "q": "(Refer to the FAA Testing Supplement, Figure 20, area 3.) With ATC authorization, you are operating your small unmanned aircraft approximately 4 SM southeast of Elizabeth City Regional Airport (ECG). What hazard is indicated to be in that area?", "c": ["High-density military operations in the vicinity.", "Unmarked balloon on a cable up to 3,008 feet AGL.", "Unmarked balloon on a cable up to 3,008 feet MSL."], "a": 2, "fig": true}, {"t": "chart", "q": "(Refer to the FAA Testing Supplement, Figure 21.) What airport is located at approximately 47° 40′ N latitude and 101° 26′ W longitude?", "c": ["Mercer County Regional Airport.", "Semshenko Airport.", "Garrison Airport."], "a": 2, "fig": true}, {"t": "chart", "q": "(Refer to the FAA Testing Supplement, Figure 26.) What does the line of latitude at area 4 measure?", "c": ["The degrees of latitude east and west of the Prime Meridian.", "The degrees of latitude north and south of the equator.", "The degrees of latitude east and west of the line that passes through Greenwich, England."], "a": 1, "fig": true}, {"t": "wx", "q": "The primary cause of all changes in the Earth’s weather is", "c": ["variation of solar energy received by the Earth’s regions", "changes in air pressure over the Earth’s surface", "movement of air masses"], "a": 0, "fig": false}, {"t": "wx", "q": "Standard sea-level pressure and temperature are", "c": ["29.92 inches Hg and 15 °C", "30.00 inches Hg and 59 °C", "29.92 inches Hg and 0 °C"], "a": 0, "fig": false}, {"t": "wx", "q": "What effect does high density altitude have on the efficiency of a UA propeller?", "c": ["Propeller efficiency is increased", "Propeller efficiency is decreased", "Density altitude does not affect propeller efficiency"], "a": 1, "fig": false}, {"t": "wx", "q": "Which combination of conditions results in the highest density altitude?", "c": ["Cold, dry air at a low elevation", "Hot, humid air at a high elevation", "Cold, humid air at sea level"], "a": 1, "fig": false}, {"t": "wx", "q": "As air temperature increases, air density", "c": ["increases", "stays the same", "decreases"], "a": 2, "fig": false}, {"t": "wx", "q": "What are the characteristics of a moist, unstable air mass?", "c": ["Cumuliform clouds and showery precipitation", "Poor visibility and smooth air", "Stratiform clouds and continuous precipitation"], "a": 0, "fig": false}, {"t": "wx", "q": "What are the characteristics of stable air?", "c": ["Good visibility and steady precipitation", "Poor visibility and steady precipitation", "Poor visibility and intermittent precipitation"], "a": 1, "fig": false}, {"t": "wx", "q": "What feature is associated with a temperature inversion?", "c": ["A stable layer of air", "An unstable layer of air", "Air mass thunderstorms"], "a": 0, "fig": false}, {"t": "wx", "q": "The temperature to which air must be cooled to become saturated is the", "c": ["dew point", "freezing point", "standard temperature"], "a": 0, "fig": false}, {"t": "wx", "q": "One weather phenomenon that will always occur when flying across a front is a change in the", "c": ["wind direction", "type of precipitation", "stability of the air mass"], "a": 0, "fig": false}, {"t": "wx", "q": "In the Northern Hemisphere, air circulates around a high-pressure system", "c": ["counterclockwise and toward the center", "clockwise and outward from the center", "clockwise and toward the center"], "a": 1, "fig": false}, {"t": "wx", "q": "The suffix “nimbus,” used in naming clouds, means", "c": ["a cloud with extensive vertical development", "a rain cloud", "a middle cloud containing ice pellets"], "a": 1, "fig": false}, {"t": "wx", "q": "Standing lenticular clouds, in mountainous areas, indicate", "c": ["an inversion", "unstable air", "turbulence"], "a": 2, "fig": false}, {"t": "wx", "q": "What conditions are necessary for the formation of thunderstorms?", "c": ["High humidity, lifting force, and unstable conditions", "High humidity, high temperature, and cumulus clouds", "Lifting force, moist air, and extensive cloud cover"], "a": 0, "fig": false}, {"t": "wx", "q": "During the life cycle of a thunderstorm, which stage is characterized mainly by downdrafts?", "c": ["Cumulus", "Dissipating", "Mature"], "a": 1, "fig": false}, {"t": "wx", "q": "Which stage of a thunderstorm begins when precipitation starts to fall?", "c": ["Cumulus stage", "Mature stage", "Dissipating stage"], "a": 1, "fig": false}, {"t": "wx", "q": "Thunderstorms reach their greatest intensity during the", "c": ["mature stage", "downdraft stage", "cumulus stage"], "a": 0, "fig": false}, {"t": "wx", "q": "What conditions result in the formation of frost?", "c": ["The collecting surface is below the dew point of the air and the dew point is below freezing", "Small drops of moisture fall on the collecting surface when the temperature is below freezing", "The surface temperature is above freezing and the dew point is below freezing"], "a": 0, "fig": false}, {"t": "wx", "q": "Advection fog is most likely to form when", "c": ["moist air moves over a colder surface", "the ground cools on a clear, calm night", "warm rain falls through cold air"], "a": 0, "fig": false}, {"t": "wx", "q": "A microburst typically lasts about", "c": ["5 minutes", "15 minutes", "45 minutes"], "a": 1, "fig": false}, {"t": "wx", "q": "When flying near large buildings on a windy day, a remote pilot should expect", "c": ["smooth air on the downwind side of the building", "turbulent, gusty winds around and downwind of the building", "reduced wind speed above the rooftop"], "a": 1, "fig": false}, {"t": "wx", "q": "Under Part 107, the minimum flight visibility from the control station is", "c": ["1 statute mile", "3 statute miles", "5 statute miles"], "a": 1, "fig": false}, {"t": "wx", "q": "Under Part 107, the minimum distance a small UA must stay from clouds is", "c": ["500 feet below and 2,000 feet horizontally", "1,000 feet below and 2,000 feet horizontally", "500 feet below and 1,000 feet horizontally"], "a": 0, "fig": false}, {"t": "wx", "q": "A ceiling is defined as the lowest layer of clouds reported as", "c": ["scattered or broken", "broken or overcast, or vertical visibility into an obscuration", "few or scattered"], "a": 1, "fig": false}, {"t": "wx", "q": "You are planning a flight more than 6 hours from now. Which briefing should you request?", "c": ["Standard briefing", "Abbreviated briefing", "Outlook briefing"], "a": 2, "fig": false}, {"t": "wx", "q": "METAR KRNO 121756Z 32014G22KT 10SM -RA FEW050 BKN090 OVC120 06/M02 A2998. What is the wind?", "c": ["From 320° true at 14 knots, gusting to 22 knots", "From 320° magnetic at 22 knots, gusting to 14 knots", "From 140° true at 32 knots"], "a": 0, "fig": false}, {"t": "wx", "q": "In the same KRNO METAR (… FEW050 BKN090 OVC120 06/M02 …), what is the ceiling?", "c": ["5,000 feet AGL", "9,000 feet AGL", "12,000 feet AGL"], "a": 1, "fig": false}, {"t": "wx", "q": "METAR KMDW 121856Z AUTO 32005KT 1 1/2SM RA OVC007 17/16 A2970 RMK AO2 RAB35. What does RAB35 mean?", "c": ["Rain began at 1835Z", "Rain will begin in 35 minutes", "Rain began 35 minutes before the report was issued"], "a": 0, "fig": false}, {"t": "wx", "q": "The only cloud type forecast in TAF reports is", "c": ["nimbostratus", "cumulonimbus", "scattered cumulus"], "a": 1, "fig": false}, {"t": "wx", "q": "When would you expect a convective SIGMET to be issued?", "c": ["For embedded thunderstorms, hail, and tornadoes", "For fog, light turbulence, and light icing", "For stratus clouds at 5,000 feet AGL or below"], "a": 0, "fig": false}, {"t": "mx", "q": "Under what condition should the remote PIC of a small UA establish a scheduled maintenance protocol?", "c": ["When the FAA requires it following an accident", "Small unmanned aircraft systems do not require maintenance", "When the manufacturer does not provide a maintenance schedule"], "a": 2, "fig": false}, {"t": "mx", "q": "Scheduled maintenance should be performed in accordance with the", "c": ["contractor requirements", "manufacturer’s suggested procedures", "stipulations in 14 CFR part 43"], "a": 1, "fig": false}, {"t": "mx", "q": "A cracked propeller found during a preflight inspection is an example of", "c": ["scheduled maintenance", "unscheduled maintenance", "an FAA-required overhaul"], "a": 1, "fig": false}, {"t": "mx", "q": "According to §107.15, who is responsible for determining that a small UAS is in a condition for safe operation?", "c": ["The remote pilot in command", "An FAA-certificated mechanic", "The aircraft manufacturer"], "a": 0, "fig": false}, {"t": "mx", "q": "Before takeoff, the aircraft should acquire a GPS position from at least", "c": ["two satellites", "four satellites", "eight satellites"], "a": 1, "fig": false}, {"t": "mx", "q": "Upon request, the remote PIC must make the small UAS available to", "c": ["the FAA for inspection or testing", "local police for registration", "the manufacturer for a warranty check"], "a": 0, "fig": false}, {"t": "adm", "q": "A news station manager tells you to “fly first, ask questions later” after you raise a safety concern. What hazardous attitude does this represent?", "c": ["Machismo", "Invulnerability", "Impulsivity"], "a": 2, "fig": false}, {"t": "adm", "q": "The effective use of all available resources — human, hardware, and information — prior to and during flight to ensure a successful outcome is called", "c": ["Crew Resource Management", "Risk Management", "Safety Management System"], "a": 0, "fig": false}, {"t": "adm", "q": "Risk management models break risk into which two components?", "c": ["Likelihood and severity", "Cost and schedule", "Pilot experience and aircraft age"], "a": 0, "fig": false}, {"t": "adm", "q": "Which checklist does a remote pilot use to evaluate their own fitness for flight?", "c": ["PAVE", "DECIDE", "IMSAFE"], "a": 2, "fig": false}, {"t": "adm", "q": "In the PAVE checklist, the “E” stands for", "c": ["emergency procedures", "external pressures", "equipment"], "a": 1, "fig": false}, {"t": "adm", "q": "What is the antidote to the anti-authority hazardous attitude?", "c": ["Follow the rules. They are usually right.", "It could happen to me.", "Taking chances is foolish."], "a": 0, "fig": false}, {"t": "adm", "q": "A remote PIC fixates on the camera feed and doesn’t notice an approaching helicopter. This is a loss of", "c": ["situational awareness", "positive control", "command authority"], "a": 0, "fig": false}, {"t": "perf", "q": "The load factor on the wings or rotors may be increased anytime", "c": ["the gross weight is reduced", "the CG is shifted rearward to the aft CG limit", "the aircraft is subjected to maneuvers other than straight and level flight"], "a": 2, "fig": false}, {"t": "perf", "q": "An unmanned airplane weighs 33 pounds. About what weight must the structure support during a 30° banked turn while maintaining altitude? (30° load factor = 1.154)", "c": ["34 pounds", "47 pounds", "38 pounds"], "a": 2, "fig": false}, {"t": "perf", "q": "An unmanned aircraft weighs 42 pounds. About what weight must the structure support during a 30° banked turn while maintaining altitude? (30° load factor = 1.154)", "c": ["42 pounds", "48 pounds", "84 pounds"], "a": 1, "fig": false}, {"t": "perf", "q": "The term “angle of attack” is defined as the angle", "c": ["between the wing chord line and the relative wind", "between the airplane’s climb angle and the horizon", "formed by the longitudinal axis and the chord line of the wing"], "a": 0, "fig": false}, {"t": "perf", "q": "What determines the longitudinal stability of an airplane?", "c": ["The location of the CG with respect to the center of lift", "The effectiveness of the rudder and rudder trim tab", "The relationship of thrust and lift to weight and drag"], "a": 0, "fig": false}, {"t": "perf", "q": "A camera mounted on a small UAS shifts the center of gravity to the rear. How will performance be affected?", "c": ["Performance will increase", "Performance will decrease", "Performance will not change"], "a": 1, "fig": false}, {"t": "perf", "q": "Which condition would reduce the performance of a small UA?", "c": ["Cool, dry air at a low elevation", "High temperature and high humidity", "A payload lighter than the maximum"], "a": 1, "fig": false}, {"t": "emer", "q": "A fly-away during landing causes the drone to strike a vehicle, causing about $800 in damage. When must you report the accident to the FAA?", "c": ["Within 10 days", "Within 30 days", "No report is required"], "a": 0, "fig": false}, {"t": "emer", "q": "During a fly-away several people are injured. Which injury must be reported to the FAA?", "c": ["Minor bruises", "Scrapes and cuts bandaged on site", "An injury that requires hospitalization"], "a": 2, "fig": false}, {"t": "emer", "q": "Which accident does NOT have to be reported to the FAA?", "c": ["A spectator loses consciousness after being hit", "Your $1,500 drone is destroyed, with no other damage", "A $900 car window is broken"], "a": 1, "fig": false}, {"t": "emer", "q": "In an in-flight emergency, the remote PIC may", "c": ["deviate from any Part 107 rule as needed to respond to the emergency", "deviate only with ATC approval", "not deviate from any Part 107 rule"], "a": 0, "fig": false}, {"t": "emer", "q": "If a small UA loses GPS but is still linked and flying erratically, the remote PIC should", "c": ["activate return to home", "switch to ATTI mode and fly it back manually", "shut off the motors immediately"], "a": 1, "fig": false}, {"t": "emer", "q": "Which can be used to extinguish a lithium battery fire?", "c": ["A Halon replacement, ABC dry chemical, or water extinguisher", "Only a Class D metal extinguisher", "Nothing; the fire must burn out"], "a": 0, "fig": false}, {"t": "emer", "q": "Power lines below what height are usually not marked or lighted?", "c": ["100 feet AGL", "200 feet AGL", "400 feet AGL"], "a": 1, "fig": false}, {"t": "phys", "q": "A remote pilot drives 15 hours to a job site and is fatigued on arrival. What is the best course of action?", "c": ["Fly now; fatigue only affects manned pilots", "Drink coffee and complete the flight", "Rest before flying, because fatigue degrades judgment and attention"], "a": 2, "fig": false}, {"t": "phys", "q": "Which is true regarding the presence of alcohol within the human body?", "c": ["A small amount of alcohol increases visual acuity", "Drinking an equal amount of water speeds up the removal of alcohol", "Judgment and decision-making abilities can be affected by even small amounts of alcohol"], "a": 2, "fig": false}, {"t": "phys", "q": "Under §91.17, no person may act as a crewmember with a blood or breath alcohol concentration of", "c": ["0.04 or greater", "0.08 or greater", "0.10 or greater"], "a": 0, "fig": false}, {"t": "phys", "q": "No person may act as a crewmember of a civil aircraft within how many hours of consuming any alcoholic beverage?", "c": ["4 hours", "8 hours", "12 hours"], "a": 1, "fig": false}, {"t": "phys", "q": "Which type of medication is most likely to slow reaction time and cause drowsiness?", "c": ["Antihistamines and decongestants", "Acetaminophen", "Aspirin"], "a": 0, "fig": false}, {"t": "night", "q": "When using the off-center viewing technique, you should scan about ___ degrees above, below, and to either side of the target.", "c": ["5", "10", "15"], "a": 1, "fig": false}, {"t": "night", "q": "Which part of the eye works best in low light?", "c": ["Cones", "Rods", "Retina"], "a": 1, "fig": false}, {"t": "night", "q": "Which of the following factors does NOT reduce night vision?", "c": ["Dark adaptation", "Fatigue", "Vitamin A deficiency"], "a": 0, "fig": false}, {"t": "night", "q": "To operate at night or during civil twilight, a small UA must have anti-collision lighting visible for at least", "c": ["1 statute mile", "3 statute miles", "5 statute miles"], "a": 1, "fig": false}, {"t": "mx", "q": "Maintenance records for a small UAS", "c": ["must be mailed to the FAA every year", "may be kept on paper, electronically, or both", "are only needed for drones over 25 pounds"], "a": 1, "fig": false}, {"t": "mx", "q": "Before every flight, the remote PIC must make sure that", "c": ["all control links are working and there is enough power for the planned flight", "the drone has been inspected by a certified mechanic", "a maintenance report has been filed with the FAA"], "a": 0, "fig": false}, {"t": "mx", "q": "Firmware updates required by the manufacturer to fix a problem are considered", "c": ["scheduled maintenance", "unscheduled maintenance", "optional and never maintenance"], "a": 1, "fig": false}, {"t": "adm", "q": "A client is pressuring you to finish the job before the weather gets worse. In the PAVE checklist, this is", "c": ["a pilot factor", "an aircraft factor", "an external pressure"], "a": 2, "fig": false}, {"t": "adm", "q": "What is the antidote to the macho hazardous attitude?", "c": ["Taking chances is foolish.", "Follow the rules. They are usually right.", "I’m not helpless. I can make a difference."], "a": 0, "fig": false}, {"t": "perf", "q": "In steady, unaccelerated flight, lift equals", "c": ["thrust", "weight", "drag"], "a": 1, "fig": false}, {"t": "perf", "q": "Bank angles beyond about ___ cause the load factor to increase rapidly.", "c": ["15°", "30°", "45°"], "a": 2, "fig": false}, {"t": "emer", "q": "If a fly-away happens in controlled airspace, the remote PIC should", "c": ["notify ATC right away", "wait 10 minutes before telling anyone", "turn off the controller"], "a": 0, "fig": false}, {"t": "phys", "q": "The first noticeable effect of dehydration is usually", "c": ["fatigue", "blurred vision", "hyperventilation"], "a": 0, "fig": false}, {"t": "phys", "q": "Hyperventilation is best treated by", "c": ["breathing faster", "slowing the breathing rate, such as by talking out loud", "drinking caffeine"], "a": 1, "fig": false}, {"t": "phys", "q": "Under §107.17, a remote pilot may not take part in a flight if they", "c": ["have not flown in 30 days", "know or have reason to know of a condition that would interfere with safe operation", "do not hold an FAA medical certificate"], "a": 1, "fig": false}, {"t": "phys", "q": "The effects of alcohol on the body can last", "c": ["about 1 hour after the last drink", "up to 48–72 hours after the last drink", "only until you feel sober"], "a": 1, "fig": false}, {"t": "night", "q": "Civil twilight in the evening is the period", "c": ["from sunset until 30 minutes after sunset", "from 30 minutes before sunset until sunset", "from sunset until 1 hour after sunset"], "a": 0, "fig": false}, {"t": "night", "q": "Full dark adaptation of the eyes takes about", "c": ["5 minutes", "30–45 minutes", "2 hours"], "a": 1, "fig": false}, {"t": "night", "q": "A still light that seems to move when you stare at it at night is called", "c": ["flicker vertigo", "autokinesis", "false horizon"], "a": 1, "fig": false}, {"t": "night", "q": "The remote PIC may reduce the intensity of the anti-collision lights at night if it is safer, but may not", "c": ["turn them off", "use white lights", "use a flash rate faster than once per second"], "a": 0, "fig": false}, {"t": "night", "q": "Over dark, featureless terrain at night, a pilot may think the aircraft is", "c": ["lower than it really is", "higher than it really is", "moving backward"], "a": 1, "fig": false}];
+</script>
+<script>
+{
+const TOPICS = [
+  ['reg','Regulations','Unit 3 · Lesson 1','Regulations'],
+  ['air','Airspace','Unit 3 · Lesson 2','Airspace & operating requirements'],
+  ['tfr','Flight restrictions','Unit 3 · Lesson 3','Airspace & operating requirements'],
+  ['chart','Chart study','Unit 3 · Lesson 4','Airspace & operating requirements'],
+  ['apt','Airport operations','Unit 4 · Lesson 5','Operations'],
+  ['radio','Radio communications','Unit 4 · Lesson 6','Operations'],
+  ['wx','Aviation weather','Unit 5 · Lesson 7','Weather'],
+  ['mx','Maintenance & preflight','Unit 6 · Lesson 8','Operations'],
+  ['adm','Decision making & CRM','Unit 6 · Lesson 9','Operations'],
+  ['perf','Loading & performance','Unit 6 · Lesson 10','Loading & performance'],
+  ['emer','Hazards & emergencies','Unit 6 · Lesson 11','Operations'],
+  ['phys','Aviation physiology','Unit 6 · Lesson 12','Operations'],
+  ['night','Night operations','Unit 6 · Lesson 13','Operations'],
+];
+const T = Object.fromEntries(TOPICS.map(t => [t[0], {name:t[1], where:t[2], area:t[3]}]));
+const STUDY = {
+  reg:'Lesson 1 Regulations notes, the Part 107 “by the numbers” box, and the Unit 3 Jeopardy.',
+  air:'Lesson 2 Airspace notes: the class-by-class table, chart colors, and LAANC.',
+  tfr:'Lesson 3 Flight Restrictions notes: special use airspace types and how to check TFRs and NOTAMs.',
+  chart:'Lesson 4 Chart Study notes and the Testing Supplement legend. Practice latitude/longitude conversions.',
+  apt:'Lesson 5 Airport Operations notes: runway numbers, markings, signs, and traffic patterns.',
+  radio:'Lesson 6 Radio Communications notes: CTAF, UNICOM, ATIS, phonetic alphabet, and Zulu time.',
+  wx:'Lesson 7 Modules 1–4 notes, METAR/TAF decoding practice, and the Unit 5 Jeopardy.',
+  mx:'Lesson 8 notes: §107.15, scheduled vs. unscheduled maintenance, and preflight checks.',
+  adm:'Lesson 9 notes: DECIDE, IMSAFE, PAVE, CRM, and the five hazardous attitudes with antidotes.',
+  perf:'Lesson 10 notes: load factor math (weight × load factor), angle of attack, and CG.',
+  emer:'Lesson 11 notes: lost link, fly-away, GPS loss, battery fires, and §107.9 accident reporting.',
+  phys:'Lesson 12 notes: fatigue, dehydration, hyperventilation, and the §91.17 alcohol and drug rules.',
+  night:'Lesson 13 notes: civil twilight, anti-collision lighting, off-center viewing, and night illusions.',
+};
+const AREAS = ['Regulations','Airspace & operating requirements','Weather','Loading & performance','Operations'];
+// full practice test: FAA weighting, 60 questions
+const FULL = {reg:12, air:5, tfr:4, chart:4, wx:9, perf:5, apt:4, radio:3, mx:3, adm:3, emer:3, phys:2, night:3};
+const MODES = [
+  {id:'diag', name:'Diagnostic', n:'52 questions', d:'4 from every topic. Best first test: it shows exactly where to start studying.'},
+  {id:'full', name:'Full practice test', n:'60 questions', d:'Weighted like the real FAA knowledge test. Good practice before a Canvas attempt.'},
+  {id:'drill', name:'Topic drill', n:'10 questions', d:'Practice one weak topic from your study plan.'},
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const status = p => p >= 80 ? ['good','Strong'] : p >= 60 ? ['mid','Review'] : ['bad','Study this'];
+let S = {view:'start', mode:'diag', name:'', supp:true, drill:'wx', qs:[], ans:[], cur:0};
+
+function render() {
+  for (const v of ['start','quiz','results']) $(v).classList.toggle('hide', S.view !== v);
+  if (S.view === 'start') drawStart();
+  if (S.view === 'quiz') drawQ();
+  if (S.view === 'results') drawResults();
+  window.claude?.hot?.snapshot?.(() => S);
+}
+function drawStart() {
+  $('modes').innerHTML = MODES.map(m => `<button type="button" class="mode" data-m="${m.id}" aria-pressed="${S.mode === m.id}"><h3>${m.name}</h3><strong>${m.n}</strong><small>${m.d}</small></button>`).join('');
+  $('drillWrap').classList.toggle('hide', S.mode !== 'drill');
+  $('stuName').value = S.name; $('hasSupp').checked = S.supp; $('drillTopic').value = S.drill;
+  $('hdrInfo').textContent = 'Mr. Cope · Room 322';
+}
+function build() {
+  const ok = q => S.supp || !q.fig;
+  const pick = (t, n) => shuffle(POOL.map((q, i) => ({...q, i})).filter(q => q.t === t && ok(q))).slice(0, n);
+  let qs = [];
+  if (S.mode === 'diag') TOPICS.forEach(t => qs.push(...pick(t[0], 4)));
+  else if (S.mode === 'full') Object.entries(FULL).forEach(([t, n]) => qs.push(...pick(t, n)));
+  else qs = pick(S.drill, 10);
+  qs = shuffle(qs).map(q => { const order = shuffle([0, 1, 2]); return {i:q.i, order}; });
+  S.qs = qs; S.ans = qs.map(() => null); S.cur = 0;
+}
+function drawQ() {
+  const n = S.qs.length, k = S.cur, item = S.qs[k], q = POOL[item.i];
+  $('qCount').textContent = `Question ${k + 1} of ${n} · ${S.ans.filter(a => a !== null).length} answered`;
+  $('qMode').textContent = `${MODES.find(m => m.id === S.mode).name} · ${S.name}`;
+  $('progBar').style.width = (100 * (k + 1) / n) + '%';
+  $('qTag').textContent = T[q.t].name;
+  $('qFig').classList.toggle('hide', !q.fig);
+  $('qText').textContent = q.q;
+  $('choices').innerHTML = item.order.map((o, j) => `<button type="button" class="choice" role="radio" aria-checked="${S.ans[k] === o}" data-o="${o}"><b>${'ABC'[j]}</b><span>${esc(q.c[o])}</span></button>`).join('');
+  $('backBtn').disabled = k === 0;
+  $('nextBtn').textContent = k === n - 1 ? 'Finish and score' : 'Next →';
+  $('dots').innerHTML = S.qs.map((_, j) => `<button type="button" data-j="${j}" class="${S.ans[j] !== null ? 'done' : ''} ${j === k ? 'cur' : ''}" aria-label="Question ${j + 1}${S.ans[j] !== null ? ', answered' : ''}">${j + 1}</button>`).join('');
+}
+function askFinish() {
+  const left = S.ans.filter(a => a === null).length;
+  if (!left) return finish();
+  $('dlgText').textContent = `You have ${left} unanswered question${left > 1 ? 's' : ''}. Unanswered questions count as wrong. Score the test anyway?`;
+  $('dlg').classList.remove('hide'); $('dlgNo').focus();
+}
+function finish() { $('dlg').classList.add('hide'); S.view = 'results'; S.done = new Date().toLocaleString(); render(); window.scrollTo(0, 0); }
+function tally() {
+  const by = {}, area = {}; let right = 0;
+  S.qs.forEach((it, j) => { const q = POOL[it.i], ok = S.ans[j] === q.a; if (ok) right++;
+    (by[q.t] ||= [0, 0]); by[q.t][1]++; if (ok) by[q.t][0]++;
+    const a = T[q.t].area; (area[a] ||= [0, 0]); area[a][1]++; if (ok) area[a][0]++; });
+  return {by, area, right, total: S.qs.length};
+}
+function drawResults() {
+  const r = tally(), pct = Math.round(100 * r.right / r.total), pass = pct >= 70;
+  $('resScore').innerHTML = `${pct}%<small>${r.right} of ${r.total} correct</small>`;
+  $('resHead').textContent = S.mode === 'drill' ? `${T[S.drill].name} drill complete` : pass ? (pct >= 80 ? 'Passing — and over the 80% goal.' : 'Passing, but not at 80% yet.') : 'Not passing yet. Here’s where to focus.';
+  $('resSub').textContent = `${MODES.find(m => m.id === S.mode).name} · ${S.name} · ${S.done}`;
+  $('passBar').style.width = pct + '%';
+  const rows = TOPICS.filter(t => r.by[t[0]]).map(t => { const [c, n] = r.by[t[0]], p = Math.round(100 * c / n); return {id:t[0], c, n, p}; });
+  $('topicRows').innerHTML = rows.map(x => { const [cls, lab] = status(x.p); return `<div class="trow"><span class="nm">${T[x.id].name}<small>${T[x.id].where}</small></span><span class="bar"><i class="b-${cls}" style="width:${Math.max(x.p, 2)}%"></i></span><span class="pct s-${cls}">${x.c}/${x.n}<small>${lab}</small></span></div>`; }).join('');
+  $('areaRows').innerHTML = AREAS.filter(a => r.area[a]).map(a => { const [c, n] = r.area[a], p = Math.round(100 * c / n), [cls] = status(p); return `<div class="trow"><span class="nm">${a}</span><span class="bar"><i class="b-${cls}" style="width:${Math.max(p, 2)}%"></i></span><span class="pct s-${cls}">${p}%</span></div>`; }).join('');
+  const weak = rows.filter(x => x.p < 80).sort((a, b) => a.p - b.p);
+  $('plan').innerHTML = weak.length
+    ? `<h3>Study these, in this order</h3><ol>${weak.slice(0, 5).map(x => `<li><b>${T[x.id].name} · ${x.p}%</b>${STUDY[x.id]} Then run a 10-question topic drill.</li>`).join('')}</ol>`
+    : `<h3>Every topic is at 80% or better</h3><p>Keep it fresh with a full practice test, and review the missed questions below.</p>`;
+  const miss = S.qs.map((it, j) => ({q: POOL[it.i], y: S.ans[j]})).filter(m => m.y !== m.q.a);
+  $('missHead').textContent = miss.length ? `Questions to review (${miss.length})` : 'No missed questions';
+  $('missList').innerHTML = miss.map(m => `<div class="miss"><span class="t">${T[m.q.t].name}${m.q.fig ? ' · Testing Supplement' : ''}</span><p>${esc(m.q.q)}</p><div class="y">Your answer: ${m.y === null ? 'no answer' : esc(m.q.c[m.y])}</div><div class="c">Correct: ${esc(m.q.c[m.q.a])}</div></div>`).join('');
+  $('copyMsg').textContent = '';
+}
+function summary() {
+  const r = tally(), pct = Math.round(100 * r.right / r.total);
+  const lines = TOPICS.filter(t => r.by[t[0]]).map(t => { const [c, n] = r.by[t[0]]; return `- ${t[1]}: ${c}/${n} (${Math.round(100 * c / n)}%)`; });
+  return `Part 107 ${MODES.find(m => m.id === S.mode).name}${S.mode === 'drill' ? ' (' + T[S.drill].name + ')' : ''}\nName: ${S.name}\nDate: ${S.done}\nScore: ${r.right}/${r.total} (${pct}%)\n\nBy topic:\n${lines.join('\n')}`;
+}
+
+$('drillTopic').innerHTML = TOPICS.map(t => `<option value="${t[0]}">${t[1]}</option>`).join('');
+$('modes').addEventListener('click', e => { const b = e.target.closest('.mode'); if (!b) return; S.mode = b.dataset.m; render(); });
+$('stuName').addEventListener('input', e => { S.name = e.target.value; });
+$('hasSupp').addEventListener('change', e => { S.supp = e.target.checked; });
+$('drillTopic').addEventListener('change', e => { S.drill = e.target.value; });
+$('setupForm').addEventListener('submit', e => { e.preventDefault(); S.name = $('stuName').value.trim(); if (!S.name) return $('stuName').focus(); build(); S.view = 'quiz'; render(); window.scrollTo(0, 0); });
+$('choices').addEventListener('click', e => { const b = e.target.closest('.choice'); if (!b) return; S.ans[S.cur] = +b.dataset.o; render(); });
+$('backBtn').addEventListener('click', () => { if (S.cur > 0) { S.cur--; render(); } });
+$('nextBtn').addEventListener('click', () => { if (S.cur < S.qs.length - 1) { S.cur++; render(); } else askFinish(); });
+$('finishBtn').addEventListener('click', askFinish);
+$('dots').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; S.cur = +b.dataset.j; render(); });
+$('dlgNo').addEventListener('click', () => $('dlg').classList.add('hide'));
+$('dlgYes').addEventListener('click', finish);
+document.addEventListener('keydown', e => {
+  if (S.view !== 'quiz' || !$('dlg').classList.contains('hide') || e.target.tagName === 'INPUT') return;
+  const k = e.key.toUpperCase(), j = 'ABC'.indexOf(k);
+  if (j >= 0) { S.ans[S.cur] = S.qs[S.cur].order[j]; render(); }
+  else if (e.key === 'ArrowRight' && S.cur < S.qs.length - 1) { S.cur++; render(); }
+  else if (e.key === 'ArrowLeft' && S.cur > 0) { S.cur--; render(); }
+});
+$('copyBtn').addEventListener('click', async () => { try { await navigator.clipboard.writeText(summary()); $('copyMsg').textContent = 'Copied. Paste it into Canvas.'; } catch (err) { $('copyMsg').textContent = 'Copy was blocked. Select the text below and copy it.'; const pre = document.createElement('pre'); pre.textContent = summary(); pre.style.whiteSpace = 'pre-wrap'; $('copyMsg').after(pre); } });
+$('againBtn').addEventListener('click', () => { S.view = 'start'; S.qs = []; S.ans = []; render(); window.scrollTo(0, 0); });
+
+const start = d => { if (d && d.view && (d.view === 'start' || (d.qs && d.qs.length))) S = Object.assign(S, d); render(); };
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>
