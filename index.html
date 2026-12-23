@@ -32,7 +32,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 header.top b{font-family:"Barlow Condensed";font-size:22px;letter-spacing:.3px}
 header.top span{opacity:.85;font-size:15px}
 </style>
-<header class="top"><div class="wrap"><b>Drone Technology · Part 107 Test Prep</b><span id="hdrInfo">Mr. Cope · Room 322</span></div></header>
+<header class="top"><div class="wrap"><b>Drone Technology · Part 107 Test Prep</b><span id="hdrInfo"></span></div></header>
 
 <style>
 #start .hero{background:var(--m);color:#fff;padding:34px 0 46px}
@@ -260,7 +260,7 @@ function drawStart() {
   $('modes').innerHTML = MODES.map(m => `<button type="button" class="mode" data-m="${m.id}" aria-pressed="${S.mode === m.id}"><h3>${m.name}</h3><strong>${m.n}</strong><small>${m.d}</small></button>`).join('');
   $('drillWrap').classList.toggle('hide', S.mode !== 'drill');
   $('stuName').value = S.name; $('hasSupp').checked = S.supp; $('drillTopic').value = S.drill;
-  $('hdrInfo').textContent = 'Mr. Cope · Room 322';
+  $('hdrInfo').textContent = '';
 }
 function build() {
   const ok = q => S.supp || !q.fig;
